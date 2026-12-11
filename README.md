@@ -71,4 +71,4 @@ npm run build
 - **CloudCart**: A full-stack E-Commerce platform built with the MERN stack and deployed via Kubernetes on AWS EKS.
 - **AI Call Center Copilot**: Real-time customer support platform using FastAPI, React, WebSockets, Whisper, and LLaMA 3.1.
 - **Hospital Management System**: Java-based application managing patient records and RBAC using JDBC and MySQL.
-- **Telecentric Image & System Architecture**: An industry-collaborated project for CareSoft focusing on system architecture.
+- **Telecentric Image & System Architecture**: An industry-collaborated project for CareSoft focusing on system Design.
